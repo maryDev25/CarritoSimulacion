@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito Profesional</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Tienda Online</h1>
+  <input type="text" id="buscador" placeholder="Buscar producto...">
+</header>
+
+<main>
+  <h2>Productos Disponibles</h2>
+  <div id="lista-productos"></div>
+</main>
+
+<!-- ICONO CARRITO -->
+<div id="icono-carrito" onclick="toggleCarrito()">
+  🛒 <span id="contador">0</span>
+</div>
+
+<!-- SIDEBAR CARRITO -->
+<div id="sidebar-carrito">
+  <div class="header-carrito">
+    <h2>Tu Carrito</h2>
+    <button onclick="toggleCarrito()">✖</button>
+  </div>
+
+  <ul id="carrito"></ul>
+
+  <div class="footer-carrito">
+    <h3>Total: <span id="total">0</span> Gs.</h3>
+    <button onclick="generarPDF()">Generar Comprobante PDF</button>
+  </div>
+</div>
+
+<!-- NOTIFICACIONES -->
+<div id="notificaciones"></div>
+
+<!-- Librería PDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
